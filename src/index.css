@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-200 font-sans antialiased;
+  }
+}
+
+/* Toastify Override for Dark Theme */
+.Toastify__toast {
+  @apply !rounded-xl !bg-slate-800 !text-slate-200 !border !border-slate-700 !shadow-md !font-sans !text-sm;
+}
+
+.Toastify__close-button {
+  @apply !text-slate-400 hover:!text-slate-200;
+}
